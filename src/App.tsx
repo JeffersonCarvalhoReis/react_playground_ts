@@ -1,13 +1,16 @@
-import './App.css'
-import Home from './pages/home/Home'
+import "./App.css";
+import Contador from "./pages/contador/Contador";
+import Login from "./pages/login/Login";
+import Tarefa from "./pages/tarefa/Tarefa";
 
 function App() {
-
-  return (
-    <>
-        <Home />
-    </>
-  )
+    return (
+        <>
+            <Login />
+            <Contador />
+            <Tarefa />
+        </>
+    );
 }
 
-export default App
+export default App;
